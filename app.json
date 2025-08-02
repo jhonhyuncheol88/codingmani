@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "MyExpoApp",
+    "name": "코딩마니",
     "slug": "MyExpoApp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/1024.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -20,10 +20,18 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.jalam_1205.MyExpoApp",
+      "enableProguardInReleaseBuilds": true,
+      "enableHermes": true
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "71069806-d5b8-4fe9-b090-552c9d1089da"
+      }
     }
   }
 }
